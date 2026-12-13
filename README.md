@@ -4,4 +4,5 @@
 
 ## 文档
 
-- [product-design.md](./product-design.md) — 产品设计思路（双轨制、树形结构、双向工作流等）
+- [platform.md](./platform.md) — 课程云产品设计思路（备课/授课/考核三场景）
+- [vibe-coding.md](./vibe-coding.md) — 氛围编程课程的课时验证与课程云链路升级
